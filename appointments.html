@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Request a massage in Cary or Raleigh by sharing your preferred office, availability, and contact details.">
+  <meta name="theme-color" content="#f8f5ed">
+  <title>Request an Appointment | Oak City Massage Therapy</title>
+  <link rel="icon" href="images/oak-mark.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/playfair.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body data-review>
+  <a class="skip" href="#main">Skip to content</a>
+  <p class="review-notice">Oak City Massage website preview</p>
+  <header class="header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="Oak City Massage Therapy home">
+    <img src="images/oak-mark.svg" alt="" width="46" height="46">
+    <span><strong>Oak City</strong><span>Massage Therapy</span></span>
+  </a>
+      <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav" hidden>
+        <span class="menu-icon" aria-hidden="true"></span><span class="menu-label" aria-hidden="true">Menu</span>
+      </button>
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <div class="nav-group"><a href="services.html">Services &amp; Rates</a><a href="first-visit.html">First Visit</a><a href="our-therapists.html">Therapists</a><a href="locations.html">Locations</a></div>
+        <div class="nav-group nav-secondary"><a href="blog.html">Blog</a><a href="earthley-products.html">Earthley Products</a><a href="careers.html">Careers</a></div>
+        <div class="nav-contact">
+          <a class="text-link" href="tel:+19193228382">Call Oak City</a><a class="text-link" href="sms:+19193228382">Text Oak City</a>
+        </div>
+      </nav>
+      <a class="button header-cta" href="appointments.html">Request a visit <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="appointment section" id="appointment"><div class="shell appointment-inner">
+    <div class="appointment-copy">
+      <p class="kicker">Appointments</p><h1>Request an appointment.</h1>
+      <p>Try the form with sample details. Appointment requests are disabled on this review copy.</p>
+      <p class="booking-phone"><a href="tel:+19193228382">919-322-8382</a></p>
+      <div class="actions"><a class="button button-light" href="tel:+19193228382">Call us</a><a class="button button-ghost" href="sms:+19193228382">Text us</a></div>
+    </div>
+    <form class="request-form" data-inbox="oakcitymassagetherapy@gmail.com" method="dialog" aria-label="Appointment request">
+      <div class="form-grid">
+        <label class="full">Name <input name="name" autocomplete="name" required maxlength="100"></label>
+        <label>Phone <input name="phone" type="tel" autocomplete="tel" maxlength="35"></label>
+        <label>Email <input name="email" type="email" autocomplete="email" maxlength="254"></label>
+        <p class="form-hint full">Enter a phone number or email so we can get back to you.</p>
+        <label>Preferred location
+          <select name="location" required><option value="">Choose a location</option><option value="Cary" data-key="cary">Cary</option>
+                <option value="Raleigh" data-key="raleigh">Raleigh</option>
+                <option value="Either location" data-key="either">Either location</option></select>
+        </label>
+        <label>Session <span class="optional">(optional)</span>
+          <select name="session"><option value="">Help me choose</option><option value="Custom massage · 30 minutes" data-key="custom-30">Custom massage · 30 minutes</option>
+                <option value="Custom massage · 60 minutes" data-key="custom-60">Custom massage · 60 minutes</option>
+                <option value="Custom massage · 90 minutes" data-key="custom-90">Custom massage · 90 minutes</option>
+                <option value="Prenatal or postpartum massage" data-key="prenatal">Prenatal or postpartum massage</option>
+                <option value="Warm bamboo massage" data-key="bamboo">Warm bamboo massage</option></select>
+        </label>
+        <label class="full">Preferred days &amp; times
+          <input name="availability" required maxlength="200" placeholder="e.g. Tuesday after 2 p.m. or Friday morning">
+        </label>
+      </div>
+      <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <p class="form-hint">Please share scheduling details only. You’ll discuss your health history with your therapist.</p>
+      <button class="button" type="submit">Send appointment request</button>
+      <p class="form-status" role="status" aria-live="polite" hidden></p>
+      <a class="text-link email-fallback" hidden>Email your request</a>
+    </form>
+  </div></section>
+  </main>
+  <footer class="footer">
+    <div class="shell footer-inner">
+      <a class="brand" href="index.html" aria-label="Oak City Massage Therapy home">
+    <img src="images/oak-mark.svg" alt="" width="46" height="46">
+    <span><strong>Oak City</strong><span>Massage Therapy</span></span>
+  </a>
+      <div class="footer-license">Alicia McIntyre · NC LMBT #11884<br>Alanna Harley · NC LMBT #17646</div>
+      <nav class="footer-contact" aria-label="More from Oak City">
+        <a href="blog.html">Massage &amp; wellness blog</a>
+        <a href="careers.html">Careers</a>
+        <a href="earthley-products.html">Earthley Products</a>
+      </nav>
+      <div class="footer-contact">
+        <a href="tel:+19193228382">919-322-8382</a>
+        <a href="mailto:oakcitymassagetherapy@gmail.com">oakcitymassagetherapy@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
